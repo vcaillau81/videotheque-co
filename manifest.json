@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Vidéothèque Nos Instruments – Castres Olympique",
-  "short_name": "Vidéothèque CO",
+  "name": "Plan de formation – Castres Olympique",
+  "short_name": "Plan de formation",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b1d48",
   "theme_color": "#0b1d48",
-  "description": "Vidéothèque technique et projet de jeu du Castres Olympique",
+  "description": "Le plan de formation du Castres Olympique : de l’EdR aux U21, Génération CO",
   "icons": [
     {
       "src": "icon-192.png",
